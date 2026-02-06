@@ -1,0 +1,1 @@
+# tripleten-qa-reporte-bugs
